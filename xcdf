@@ -1,0 +1,10 @@
+git config --global user.name "NamaKamu"
+git config --global user.email "email@contoh.com"
+git init
+git add .
+git add nama_file.txt
+git commit -m "Pesan commit kamu"
+git commit -m "Menambahkan fitur login"
+git remote add origin https://github.com/username/nama-repo.git
+git push -u origin main
+git push -u origin master
